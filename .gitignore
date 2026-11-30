@@ -41,3 +41,11 @@ Desktop.ini
 coverage/
 dist/
 build/
+
+# Additional local/secret artifacts
+*.db
+*.jsonl
+config.py
+*.webarchive
+__pycache__/
+credentials*
