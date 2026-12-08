@@ -6,16 +6,19 @@
 <meta name="theme-color" content="#ffffff">
 <meta name="description" content="Roofy: learn the parts of a roof, spot damage, read pitch and talk to homeowners in six short steps.">
 <title>Roofy</title>
+<link rel="stylesheet" href="fonts.css">
+<link rel="preload" as="image" href="img/hero.jpg">
 <link rel="preload" as="image" href="media/roof-layers-poster.webp?v=2611242155">
 <link rel="preload" as="image" href="media/roof-layers-800.gif">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M3 17 16 6l13 11h-4v10H7V17z' fill='%23ff8400'/%3E%3C/svg%3E">
 <link rel="apple-touch-icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23fff'/%3E%3Cpath d='M3 17 16 6l13 11h-4v10H7V17z' fill='%23ff8400'/%3E%3C/svg%3E">
 <style>
-  html, body { margin: 0; background: #fff; color: #16181d; -webkit-text-size-adjust: 100%; }
+  :root { --acc: #ff8400; --on-acc: #111111; }
+  html, body { margin: 0; background: #ffffff; color: #111111; -webkit-text-size-adjust: 100%; }
   body { font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, Helvetica, Arial, sans-serif; padding-bottom: env(safe-area-inset-bottom); }
   *, *::before, *::after { box-sizing: border-box; }
   button { -webkit-tap-highlight-color: transparent; }
-  a { color: #c25e00; }
+  a { color: var(--acc); }
   [role=tablist]::-webkit-scrollbar { display: none; }
   noscript { display: block; padding: 24px; }
   /* Layers GIF: show a light first frame instantly while the GIF loads */
@@ -26,6 +29,6 @@
 <body>
 <div id="root"></div>
 <noscript>Roofy needs JavaScript turned on.</noscript>
-<script src="app.js?v=261124212200"></script>
+<script src="app.js?v=261208113500"></script>
 </body>
 </html>
