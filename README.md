@@ -1,4 +1,4 @@
-# Roof Guide
+# Roofy
 
 A mobile-first roofing guide: a six-step walkthrough, a 3D house with tappable parts, a damage library with an inspection walk, and a pitch tool. Sources are cited in the guide.
 
